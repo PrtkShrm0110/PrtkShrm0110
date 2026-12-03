@@ -11,7 +11,7 @@ I'm a Mechanical Engineer passionate about engineering, mobility and intelligent
 ### 🛠️ Tools & Technologies
 - **Programming:** MATLAB, Python, C/C++
 - **Modelling & Simulation:** Simulink, Simscape
-- **Development Tools:** Git, GitHub, Jira, Confluence, VS Code
+- **Development Tools:** Git, GitHub, Jira, Confluence, VS Code, Synopsys Silver
 
 ### 📫 How to reach me
 - **LinkedIn:** [https://www.linkedin.com/in/prateek-sharma-745313139/](https://www.linkedin.com/)
