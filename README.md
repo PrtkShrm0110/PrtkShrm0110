@@ -16,8 +16,8 @@ I'm a Mechanical Engineer working at the intersection of **automotive systems, s
 - **Development Tools:** Git, GitHub, Jira, Confluence
 
 ### 📫 How to reach me
-- **LinkedIn:** [Add your LinkedIn profile URL](https://www.linkedin.com/)
-- **Email:** [Add your professional email address](mailto:your.email@example.com)
+- **LinkedIn:** [https://www.linkedin.com/in/prateek-sharma-745313139/](https://www.linkedin.com/)
+
 
 ---
 
