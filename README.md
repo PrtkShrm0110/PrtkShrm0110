@@ -1,6 +1,6 @@
 # Hi, I'm a Development Engineer 👋
 
-I'm a Mechanical Engineer passionate about engineering, mobility and intelligent systems. My background spans vehicle engineering, mechanical systems, simulation, software development and system-level validation. I enjoy working across disciplines to understand, develop and improve complex engineering systems.
+I'm a Development Engineer passionate about engineering, mobility and intelligent systems. My background spans vehicle engineering, mechanical systems, simulation, software development and system-level validation. I enjoy working across disciplines to understand, develop and improve complex engineering systems.
 
 ### 🔧 What I'm currently working on
 - Developing and validating virtual ECU environments for automotive applications.
